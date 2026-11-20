@@ -1,0 +1,23 @@
+version: 2.1
+
+orbs:
+  node: circleci/node@7.1.0
+
+functions:
+  setup-go: github.com/circleci-functions/setup-go@v0.6.0
+
+jobs:
+  test:
+    docker:
+      - image: cimg/base:2025.01
+    steps:
+      - checkout
+      - setup-go:
+          with:
+            version: "1.25"
+      - run: go version
+
+workflows:
+  main:
+    jobs:
+      - test
