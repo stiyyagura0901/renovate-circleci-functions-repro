@@ -4,7 +4,7 @@ orbs:
   node: circleci/node@7.1.0
 
 functions:
-  setup-go: github.com/circleci-functions/setup-go@v0.6.0
+  setup-go: github.com/circleci-functions/setup-go@v0.7.0
 
 jobs:
   test:
